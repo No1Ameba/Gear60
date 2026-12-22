@@ -1,0 +1,251 @@
+ERC 보고 (2026-12-19T00:04:42+0900, UTF8 인코딩)
+Report includes: 오류, 경고
+
+***** 시트 /
+[lib_symbol_mismatch]: 심볼 'RP2040'가 라이브러리 'MCU_RaspberryPi'의 복사본과 일치하지 않음
+    ; warning
+    @(58.42 mm, 69.85 mm): 심볼 U4 [RP2040]
+[footprint_link_issues]: 풋프린트 'SOIC-8_5.23x5.23mm_P1.27mm'이(가) 라이브러리 'Package_SO'에서 찾을 수 없습니다.
+    ; warning
+    @(115.57 mm, 196.85 mm): 심볼 U3 [W25Q128JVS]
+[lib_symbol_mismatch]: 심볼 'W25Q128JVS'가 라이브러리 'Memory_Flash'의 복사본과 일치하지 않음
+    ; warning
+    @(115.57 mm, 196.85 mm): 심볼 U3 [W25Q128JVS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(242.57 mm, 54.61 mm): 심볼 MX1 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(242.57 mm, 77.47 mm): 심볼 MX17 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(236.22 mm, 99.06 mm): 심볼 MX32 [MX_SW_HS]
+[lib_symbol_mismatch]: 심볼 'Crystal_GND24'가 라이브러리 'Device'의 복사본과 일치하지 않음
+    ; warning
+    @(172.72 mm, 194.31 mm): 심볼 Y1 [Crystal_GND24]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(242.57 mm, 99.06 mm): 심볼 MX33 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(257.81 mm, 54.61 mm): 심볼 MX2 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(234.95 mm, 119.38 mm): 심볼 MX47 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(257.81 mm, 77.47 mm): 심볼 MX18 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(242.57 mm, 119.38 mm): 심볼 MX48 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(236.22 mm, 139.70 mm): 심볼 MX73 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(257.81 mm, 97.79 mm): 심볼 MX34 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(271.78 mm, 54.61 mm): 심볼 MX3 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(242.57 mm, 139.70 mm): 심볼 MX63 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(271.78 mm, 77.47 mm): 심볼 MX19 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(257.81 mm, 119.38 mm): 심볼 MX49 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(271.78 mm, 97.79 mm): 심볼 MX35 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(287.02 mm, 54.61 mm): 심볼 MX4 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(257.81 mm, 139.70 mm): 심볼 MX64 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(271.78 mm, 119.38 mm): 심볼 MX50 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(287.02 mm, 77.47 mm): 심볼 MX20 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(265.43 mm, 139.70 mm): 심볼 MX74 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(287.02 mm, 97.79 mm): 심볼 MX36 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(271.78 mm, 139.70 mm): 심볼 MX65 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(300.99 mm, 54.61 mm): 심볼 MX5 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(300.99 mm, 77.47 mm): 심볼 MX21 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(287.02 mm, 119.38 mm): 심볼 MX51 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(279.40 mm, 139.70 mm): 심볼 MX75 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(300.99 mm, 97.79 mm): 심볼 MX37 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(316.23 mm, 54.61 mm): 심볼 MX6 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(300.99 mm, 119.38 mm): 심볼 MX52 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(316.23 mm, 77.47 mm): 심볼 MX22 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(316.23 mm, 97.79 mm): 심볼 MX38 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(330.20 mm, 54.61 mm): 심볼 MX7 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(316.23 mm, 119.38 mm): 심볼 MX53 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(330.20 mm, 77.47 mm): 심볼 MX23 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(330.20 mm, 97.79 mm): 심볼 MX39 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(316.23 mm, 139.70 mm): 심볼 MX66 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(345.44 mm, 54.61 mm): 심볼 MX8 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(330.20 mm, 119.38 mm): 심볼 MX54 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(345.44 mm, 77.47 mm): 심볼 MX24 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(345.44 mm, 97.79 mm): 심볼 MX40 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(360.68 mm, 54.61 mm): 심볼 MX9 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(345.44 mm, 119.38 mm): 심볼 MX55 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(345.44 mm, 139.70 mm): 심볼 MX67 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(350.52 mm, 139.70 mm): 심볼 MX76 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(375.92 mm, 54.61 mm): 심볼 MX10 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(360.68 mm, 119.38 mm): 심볼 MX56 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(375.92 mm, 77.47 mm): 심볼 MX25 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(375.92 mm, 97.79 mm): 심볼 MX41 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(389.89 mm, 54.61 mm): 심볼 MX11 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(375.92 mm, 119.38 mm): 심볼 MX57 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(389.89 mm, 77.47 mm): 심볼 MX26 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(375.92 mm, 139.70 mm): 심볼 MX68 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(389.89 mm, 97.79 mm): 심볼 MX42 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(389.89 mm, 119.38 mm): 심볼 MX58 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(405.13 mm, 54.61 mm): 심볼 MX12 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(405.13 mm, 77.47 mm): 심볼 MX27 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(389.89 mm, 139.70 mm): 심볼 MX69 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(405.13 mm, 97.79 mm): 심볼 MX43 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(405.13 mm, 119.38 mm): 심볼 MX59 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(420.37 mm, 54.61 mm): 심볼 MX13 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(420.37 mm, 77.47 mm): 심볼 MX28 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(405.13 mm, 139.70 mm): 심볼 MX70 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(420.37 mm, 97.79 mm): 심볼 MX44 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(411.48 mm, 139.70 mm): 심볼 MX77 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(420.37 mm, 119.38 mm): 심볼 MX60 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(435.61 mm, 54.61 mm): 심볼 MX14 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(435.61 mm, 77.47 mm): 심볼 MX29 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(420.37 mm, 139.70 mm): 심볼 MX71 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(426.72 mm, 139.70 mm): 심볼 MX78 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(449.58 mm, 54.61 mm): 심볼 MX15 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(449.58 mm, 77.47 mm): 심볼 MX30 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(455.93 mm, 54.61 mm): 심볼 MX16 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(449.58 mm, 97.79 mm): 심볼 MX45 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(449.58 mm, 119.38 mm): 심볼 MX61 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(449.58 mm, 139.70 mm): 심볼 MX72 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(455.93 mm, 119.38 mm): 심볼 MX62 [MX_SW_HS]
+[lib_symbol_issues]: 심볼 MX_SW_HS를 라이브러리 'PCM_marbastlib-mx'에서 찾을 수 없음
+    ; warning
+    @(455.93 mm, 139.70 mm): 심볼 MX79 [MX_SW_HS]
+
+***** 시트 /USB_Hub/
+
+ ** ERC 메시지: 81 오류 0 경고 81
